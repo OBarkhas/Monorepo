@@ -1,0 +1,10 @@
+{
+  "name": "@monorepo-start/todo-app-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@monorepo-start/todo-app"
+    ]
+  }
+}
