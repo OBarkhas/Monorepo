@@ -3,11 +3,8 @@
   "compileOnSave": false,
   "files": [],
   "references": [
-    {
-      "path": "./apps/todo/todo-app-e2e"
-    },
-    {
-      "path": "./apps/todo/todo-app"
-    }
+    { "path": "./apps/todo/todo-app-e2e" },
+    { "path": "./apps/todo/todo-app" },
+    { "path": "./libs/shadcn" }
   ]
 }

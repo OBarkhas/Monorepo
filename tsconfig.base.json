@@ -8,6 +8,7 @@
     "lib": ["es2022"],
     "module": "esnext",
     "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
     "noEmitOnError": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
@@ -16,6 +17,13 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@monorepo-start/source"]
+    "customConditions": ["@monorepo-start/source"],
+    "paths": {
+      "@monorepo-start/shadcn": ["./libs/shadcn/src/index.ts"],
+      "@monorepo-start/shadcn/utils": ["./libs/shadcn/src/lib/utils.ts"],
+      "@monorepo-start/shadcn/ui/*": ["./src/ui/*"],
+      "@monorepo-start/shadcn/lib/*": ["./libs/shadcn/src/lib/*"],
+      "@monorepo-start/shadcn/hooks/*": ["./libs/shadcn/src/hooks/*"]
+    }
   }
 }
